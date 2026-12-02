@@ -1,0 +1,20 @@
+{
+  "name": "ibis",
+  "package": "ibis-framework",
+  "version": "1.0.0",
+  "title": "مكتبة ibis — تحليل بيانات موحد للغة APL",
+  "description": "تحليل بيانات موحد. كلمات عربية للغة APL تلف حزمة ibis.",
+  "entry": "ibis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ibis-framework"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ibis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ibis"
+}
