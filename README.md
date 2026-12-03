@@ -24,7 +24,7 @@ pip install ibis-framework
 
 ## الكلمات اللي بتضيفها
 
-**3302 عنصراً عربياً** (الدوال: 3100، الثوابت: 202).
+**3289 عنصراً عربياً** (الدوال: 3088، الثوابت: 201).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1443,18 +1443,6 @@ pip install ibis-framework
 | `آيبس_باكيندس_كونيكت` | `ibis.backends.connect` | دالة |
 | `آيبس_باكيندس_نو_ورل` | `ibis.backends.NoUrl` | دالة |
 | `آيبس_باكيندس_نو_يكسامبل_لودير` | `ibis.backends.NoExampleLoader` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند` | `ibis.backends.oracle.Backend` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_أسقط_تابل` | `ibis.backends.oracle.Backend.drop_table` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_إنشاء_تابل` | `ibis.backends.oracle.Backend.create_table` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_بداية` | `ibis.backends.oracle.Backend.begin` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_جلب_ستشيما` | `ibis.backends.oracle.Backend.get_schema` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_دو_كونيكت` | `ibis.backends.oracle.Backend.do_connect` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_راو_سقل` | `ibis.backends.oracle.Backend.raw_sql` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_فروم_كونيكتيون` | `ibis.backends.oracle.Backend.from_connection` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_فيرسيون` | `ibis.backends.oracle.Backend.version` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_قائمة_تابليس` | `ibis.backends.oracle.Backend.list_tables` | دالة |
-| `آيبس_باكيندس_وراكل_باكيند_قائمة_داتاباسيس` | `ibis.backends.oracle.Backend.list_databases` | دالة |
-| `آيبس_باكيندس_وراكل_ميتاداتا_رو_إلى_نوع` | `ibis.backends.oracle.metadata_row_to_type` | دالة |
 | `آيبس_باكيندس_ورل_فروم_مسار` | `ibis.backends.UrlFromPath` | دالة |
 | `آيبس_باكيندس_يكسامبل_لودير` | `ibis.backends.ExampleLoader` | دالة |
 | `آيبس_باكيندس_يملك_كورينت_داتاباس` | `ibis.backends.HasCurrentDatabase` | دالة |
@@ -3284,7 +3272,6 @@ pip install ibis-framework
 | `آيبس_باكيندس_سينجليستوريدب_TYPE_تشيكينج` | `ibis.backends.singlestoredb.TYPE_CHECKING` | ثابت |
 | `آيبس_باكيندس_فلينك_TYPE_تشيكينج` | `ibis.backends.flink.TYPE_CHECKING` | ثابت |
 | `آيبس_باكيندس_فلينك_دل_TYPE_تشيكينج` | `ibis.backends.flink.ddl.TYPE_CHECKING` | ثابت |
-| `آيبس_باكيندس_وراكل_TYPE_تشيكينج` | `ibis.backends.oracle.TYPE_CHECKING` | ثابت |
 | `آيبس_فورماتس_TYPE_تشيكينج` | `ibis.formats.TYPE_CHECKING` | ثابت |
 | `آيبس_كومون_انوتاتيونس_TYPE_تشيكينج` | `ibis.common.annotations.TYPE_CHECKING` | ثابت |
 | `آيبس_كومون_انوتاتيونس_VAR_بوسيتيونال` | `ibis.common.annotations.VAR_POSITIONAL` | ثابت |
